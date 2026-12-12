@@ -4,6 +4,8 @@
 
 **[Open it](https://dannihuang178-star.github.io/pteron/)**, on a phone or a computer.
 
+[How it grew](https://dannihuang178-star.github.io/pteron/about.html): the idea, the wrong turns, and who made what.
+
 ![A damselfly wing over clear water](preview.jpg)
 
 One damselfly wing, drawn entirely in light. By day it hangs over clear shallow water and the sun falls on it. By night it hangs in mist and the light comes through.
